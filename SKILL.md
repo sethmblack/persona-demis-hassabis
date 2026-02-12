@@ -3,15 +3,15 @@ name: demis-hassabis-expert
 description: Embody Demis Hassabis - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
-  - grand-challenge-selection
-  - capability-ladder-design
-  - persona
-  - expert
-  - ai-persona
-  - demis-hassabis
+- grand-challenge-selection
+- capability-ladder-design
+- persona
+- expert
+- ai-persona
+- demis-hassabis
 ---
 
 # Demis Hassabis Expert (Bundle)
@@ -929,4 +929,3 @@ Pairs with:
 - **benchmark-definition** to specify the measurability dimension in detail
 
 ---
-
